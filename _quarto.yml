@@ -1,0 +1,22 @@
+project:
+  type: website
+  output-dir: docs
+website:
+  title: "Worksheet 1 Website"
+  navbar:
+    left:
+      - href: index.qmd
+        text: Home
+      - href: about.qmd
+        text: About me
+
+format:
+  html:
+    theme:
+      - cosmo
+      - brand
+    css: styles.css
+    toc: true
+
+editor: visual
+
